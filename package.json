@@ -1,0 +1,23 @@
+{
+  "name": "shopify-ui",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "clean": "rm -rf dist",
+    "dev": "concurrently \"esbuild src/index.ts --bundle --format=esm --outfile=dist/index.js --watch\" \"tsc --emitDeclarationOnly --watch\"",
+    "build": "node esbuild.config.js && tsc --emitDeclarationOnly"
+  },
+  "keywords": [],
+  "files": [
+    "dist"
+  ],
+  "author": "aljimsondev",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "esbuild": "^0.25.12",
+    "esbuild-plugin-copy": "^2.1.1",
+    "typescript": "^5.9.3"
+  },
+  "description": ""
+}
